@@ -1,6 +1,6 @@
 {
   "name": "react-fath",
-  "homepage": "https://github.com/turfa-77/react-fath-portfolio",
+  "homepage": "https://github.com/turfa-77/react-fath-portfolio/",
   "private": true,
   "version": "0.0.0",
   "type": "module",
@@ -16,7 +16,9 @@
     "@tailwindcss/vite": "^4.1.18",
     "animate.css": "^4.1.1",
     "aos": "^3.0.0-beta.6",
+    "gh": "^1.11.14",
     "gh-pages": "^6.3.0",
+    "pages": "^0.0.16",
     "react": "^19.2.0",
     "react-dom": "^19.2.0",
     "remixicon": "^4.8.0",
